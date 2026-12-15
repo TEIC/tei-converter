@@ -11,10 +11,10 @@ import pl.psnc.dl.ege.types.ConversionActionArguments;
 import pl.psnc.dl.ege.types.DataType;
 import pl.psnc.dl.ege.configuration.EGEConstants;
 
-final class ConverterConfiguration
+public class ConverterConfiguration
 {
 
-	private static final Logger LOGGER = LogManager.getLogger(TEIConverter.class);
+	public static final Logger LOGGER = LogManager.getLogger(TEIConverter.class);
 
 	public static final String PROFILE_NOT_FOUND_MSG = "Profile not found, setting default profile...";
 
