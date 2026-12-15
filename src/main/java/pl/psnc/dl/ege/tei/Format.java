@@ -17,7 +17,7 @@ public enum Format {
     LITE("TEI","text/xml","lite","ODDC", "Compiled TEI ODD", "text", "ODD documentation as TEI Lite", "text", false, 10),
     ODDHTML("oddhtml","application/xhtml+xml","oddhtml","ODDC", "Compiled TEI ODD", "text", "ODD documentation as HTML", "text", false, 5),
     ODDJSON("oddjson","application/json","oddjson","ODDC", "Compiled TEI ODD", "text", "Source ODD spec in JSON notation", "text", false, 10),
-    ODT("odt","application/vnd.oasis.opendocument.text","odt","TEI", "TEI P5 XML Document", "text", "OpenOffice Text (.odt)", "text", true, 8),
+    ODT("odt","application/vnd.oasis.opendocument.text","odt","TEI", "TEI P5 XML Document", "text", "OpenDocument Format Text (.odt)", "text", true, 8),
     RDF("rdf","application/rdf+xml","rdf","TEI", "TEI P5 XML Document", "text", "RDF XML", "text", true, 5),
     RELAXNG("relaxng","application/xml-relaxng","rng","ODDC", "Compiled TEI ODD", "text", "RELAX NG schema", "text", true, 10),
     RNC("rnc","application/relaxng-compact","rnc","ODDC", "Compiled TEI ODD", "text", "RELAX NG compact schema", "text", false, 10),
