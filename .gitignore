@@ -20,3 +20,4 @@
 !test-input.odd.zip
 !expected-output.xml
 !expected-output.txt
+!required.sh
