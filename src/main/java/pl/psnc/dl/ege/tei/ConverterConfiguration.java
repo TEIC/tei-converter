@@ -157,9 +157,4 @@ public class ConverterConfiguration
 	}
 
 
-	private ConverterConfiguration()
-	{
-
-	}
-
 }

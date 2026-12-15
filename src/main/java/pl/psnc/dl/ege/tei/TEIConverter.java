@@ -140,7 +140,6 @@ public class TEIConverter implements Converter,ErrorHandler {
 
 		DateFormat dateFormat = new SimpleDateFormat("yyyy/MM/dd HH:mm:ss");
 		Date date = new Date();
-		System.out.println(ConverterConfiguration.CONVERSIONS);
 		try {
 			for (ConversionActionArguments cadt : ConverterConfiguration.CONVERSIONS) {
 				if (conversionDataTypes.equals(cadt)) {
